@@ -1,4 +1,4 @@
-Welcome to the mrf wiki!
+# Welcome to the mrf wiki!
 This repository includes a Magnetic Resonance Fingerprinting (MRF) open source package. The package includes sequence design, image reconstruction, dictionary matching, and ROI analysis tool for ISMRM/NIST phantom. 
 
 ## Motivation
