@@ -1,11 +1,8 @@
 # Welcome to the mrf wiki!
-This repository includes a Magnetic Resonance Fingerprinting (MRF) open source package. The package includes sequence design, image reconstruction, dictionary generation, dictionary matching, and ROI analysis tool for ISMRM/NIST phantom. 
+Open source MRF is a vendor-neutral, open source tool that enables consistent implementations across platforms for meaningful comparisons of MRF sequences. The package includes sequence design, image reconstruction, dictionary generation, dictionary matching, and ROI analysis tool for ISMRM/NIST phantom. The work originated as an abstract submission to ISMRM 2019.  
 
 ## Motivation
 MRF is a novel framework that has the potentials to overcome some current challenges in Magnetic Resonance Imaging (MRI)[1]. However, a vendor-neutral tool is required to enable consistent implementations across platforms for meaningful comparisons. In this project, we develop an open source MRF package that enables fast prototyping of MRF sequence leveraging Pulseq[2]. 
-
-
-
 
 ## Reference
 1. Ma D, Gulani V, Seiberlich N et al. Magnetic resonance fingerprinting. Nature. 2013;495(7440):187-192. doi:10.1038/nature11971
