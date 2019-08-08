@@ -1,7 +1,14 @@
 This script construct a MRF sequence using Pulseq framework. 
 
-
-1. Pull the repository, the main script for sequence design locates in the folder **Sequence_Design**.
-2. Open the script **gen_MRF_sequence_pulseq.m** and run it.
-3. The script will reproduce a verified MRF sequence using the flip angle and TR introduced in README.md
-4. The sequence can be directly ran on a scanner with latest version of Pulseq interpreter installed. 
+## Method
+To run gen_MRF_sequence_pulseq.m, Pulseq is required. In the script, a MRF sequence based on Jiang's paper [1] is implemented. The flip angles and TR used are shown below:
+<p align="center"> <a>
+    <img title="flip angles" src="https://github.com/imr-framework/mrf/blob/master/images/MRF_FA_all.png" width="225">
+  </a></p>
+<p align="center"> <a>
+    <img title="TR" src="https://github.com/imr-framework/mrf/blob/master/images/MRF_TR_all.png" width="225">
+  </a></p>
+After running the script, a **.seq** file will be generated at the current folder. A plot shown below will be displayed. 
+<p align="center"> <a>
+    <img title="sequence_plot" src="https://github.com/imr-framework/mrf/blob/master/images/Sequence plot.png" width="225">
+  </a></p>
