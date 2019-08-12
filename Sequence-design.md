@@ -16,3 +16,4 @@ A .seq file will also be generated in the same folder which has the name as show
 <p align="center"> <a>
     <img title="seq file" src="https://github.com/imr-framework/mrf/blob/master/images/Seq file.PNG" width="225">
   </a></p>
+This .seq file has been verified on a scanner. User should be able to test the sequence on any scanner with the latest version of pulseq interpreter. 
