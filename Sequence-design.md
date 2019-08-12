@@ -14,5 +14,5 @@ After running the script, a sequence plot shown below will be displayed.
   </a></p>
 A .seq file will also be generated in the same folder which has the name as shown below.
 <p align="center"> <a>
-    <img title="seq file" src="https://github.com/imr-framework/mrf/blob/master/images/Seq file.png" width="225">
+    <img title="seq file" src="https://github.com/imr-framework/mrf/blob/master/images/Seq file.PNG" width="225">
   </a></p>
