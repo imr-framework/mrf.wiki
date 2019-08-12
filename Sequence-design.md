@@ -8,7 +8,11 @@ To run gen_MRF_sequence_pulseq.m, Pulseq is required. In the script, a MRF seque
 <p align="center"> <a>
     <img title="TR" src="https://github.com/imr-framework/mrf/blob/master/images/MRF_TR_all.png" width="225">
   </a></p>
-After running the script, a .seq file will be generated at the current folder. A plot shown below will be displayed. 
+After running the script, a sequence plot shown below will be displayed. 
 <p align="center"> <a>
-    <img title="sequence_plot" src="https://github.com/imr-framework/mrf/blob/master/images/Sequence plot.png" width="225">
+    <img title="sequence plot" src="https://github.com/imr-framework/mrf/blob/master/images/Sequence plot.png" width="225">
+  </a></p>
+A .seq file will also be generated in the same folder which has the name as shown below.
+<p align="center"> <a>
+    <img title="seq file" src="https://github.com/imr-framework/mrf/blob/master/images/Seq file.png" width="225">
   </a></p>
