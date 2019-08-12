@@ -13,7 +13,7 @@ After running the script, a sequence plot as well as a spiral trajectory plot sh
     <img title="sequence plot" src="https://github.com/imr-framework/mrf/blob/master/images/Sequence plot.png" width="225">
   </a></p>
 <p align="center"> <a>
-    <img title="trajector plot" src="https://github.com/imr-framework/mrf/blob/master/images/Trajector plot.png" width="225">
+    <img title="trajector plot" src="https://github.com/imr-framework/mrf/blob/master/images/Spiral plot.png" width="225">
   </a></p>
 A .seq file will also be generated in the same folder which has the name as shown below.
 <p align="center"> <a>
