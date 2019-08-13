@@ -13,6 +13,5 @@ The algorithm is a two step process. The first step, the algorithm tries to loca
     <img title="T2 map rotate all spheres" src="https://github.com/imr-framework/mrf/blob/master/images/T2_map_with_ROI.png" width="225">
   </a></p>
 
-
-The script is based on the assumption that the relative location between each sphere and sphere 1 does not change for different maps on the same ISMRM/NIST phantom. It is largely true but sometimes small adjustments on the location maps are required for better performance. 
+The assumption is largely true but sometimes small adjustments on the location maps are required for better performance. 
 
