@@ -3,7 +3,7 @@ This function inputs a parameter map (T1/T2) and returns the locations of all 14
 ## Method
 The algorithm is a two step process. The first step, the algorithm tries to locate Sphere 1 in the map based on the true values of the sphere. The second step, based on the location of Sphere 1, the algorithm uses a location map to find the locations of other spheres. The following details each process. 
 
-1. As an example, we use a T2 map that is rotated by 30 degrees. The algorithm is able to first detect sphere 1.
+1. As an example, we use a T2 map that is rotated by 30 degrees to test if the algorithm is robust to rotation. The algorithm is able to first detect sphere 1.
 <p align="center"> <a>
     <img title="T2 map rotate" src="https://github.com/imr-framework/mrf/blob/master/images/T2_map_sphere_1.png" width="225">
   </a></p>
