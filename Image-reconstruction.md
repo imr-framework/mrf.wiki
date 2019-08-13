@@ -1,8 +1,16 @@
 This script reconstructs images based on raw data and trajectory file. 
 
 ## Method
-To run MRF_recon.m, MIRT (Michigan Image Reconstruction Toolbox) is required. The script will ask the user to locate a .dat raw data file and a .mat trajectory file to complete and reconstruction. The script will then multiply the density compensation function (dcf) with raw data.
-
+To run MRF_recon.m, MIRT (Michigan Image Reconstruction Toolbox) is required. The script will ask the user to locate a .dat raw data file and a .mat trajectory file, convert the .dat file to .mat file, multiply the density compensation function (dcf) with raw data, and then reconstruct the data using sliding window and complex coil combination method. The following details each step. 
+1. The script reads a .dat raw data and convert it to .mat raw data as shown below, then concatenates the data from different partitions.
+<p align="center"> <a>
+    <img title="select raw data" src="https://github.com/imr-framework/mrf/blob/master/images/select raw data.png" width="275">
+  </a></p>
+2. The script reads a .mat trajectory file as shown blow. The algorithm compares the length of raw data file and trajectory file to see if they match. If the raw data is longer than the trajectory file, the rewinder in the end will be cut.
+<p align="center"> <a>
+    <img title="select traj data" src="https://github.com/imr-framework/mrf/blob/master/images/select traj data.png" width="275">
+  </a></p>
+3. 
 In this implementation, because the spiral has 48 shots, the sliding window is 24 points before and 24 points after for each time points. The algorithm combines all of them to complete K-space. The idea can be shown below.
 <p align="center"> <a>
     <img title="sliding window" src="https://github.com/imr-framework/mrf/blob/master/images/Sliding window.png" width="225">
