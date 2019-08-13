@@ -13,5 +13,5 @@ The algorithm is a two step process. The first step, the algorithm tries to loca
     <img title="T2 map rotate all spheres" src="https://github.com/imr-framework/mrf/blob/master/images/T2_map_with_ROI.png" width="225">
   </a></p>
 
-The assumption is largely true but sometimes small adjustments on the location maps are required for better performance. 
+3. Four .mat map data are provided as example data under mrf/ROI_analysis_tool/Data. User should be able to run mrf/ROI_analysis_tool/ROI_ana_demo.m and check the results for these four map data. User should also be able to load their own map data and test the script. The assumption that the algorithm is based on is largely true but sometimes small adjustments on the location maps are required for better performance. 
 
