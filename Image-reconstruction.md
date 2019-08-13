@@ -10,12 +10,11 @@ To run MRF_recon.m, MIRT (Michigan Image Reconstruction Toolbox) is required. Th
 <p align="center"> <a>
     <img title="select traj data" src="https://github.com/imr-framework/mrf/blob/master/images/select traj data.png" width="275">
   </a></p>
-3. 
-In this implementation, because the spiral has 48 shots, the sliding window is 24 points before and 24 points after for each time points. The algorithm combines all of them to complete K-space. The idea can be shown below.
+3. In this implementation, because the spiral has 48 shots, the sliding window is 24 points before and 24 points after for each time points. The algorithm combines all of them to complete K-space. The idea can be shown below.
 <p align="center"> <a>
     <img title="sliding window" src="https://github.com/imr-framework/mrf/blob/master/images/Sliding window.png" width="225">
   </a></p>
-Depending on the location of the coil, when combining data from different coils, their phase needs to be corrected. This idea is well explained in [1].
+4. Depending on the location of the coil, when combining data from different coils, their phase needs to be corrected. This idea is well explained in [1].
 
 Then it will generate reconstructed image as shown below.
 <p align="center"> <a>
