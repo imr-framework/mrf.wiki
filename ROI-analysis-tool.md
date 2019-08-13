@@ -1,7 +1,7 @@
 This function inputs a parameter map (T1/T2) and returns the locations of all 14 spheres in a IMSRM/NIST phantom.
 
 ## Method
-The algorithm is a two step process. The first step, the algorithm tries to locate Sphere 1 in the map based on the true values of the sphere. The second step, based on the location of Sphere 1, the algorithm uses a location map to find the locations of other spheres. The following details each process. 
+The algorithm is a two step process. The first step, the algorithm tries to locate Sphere 1 in the map based on the true values of the sphere. The second step, based on the location of Sphere 1, the algorithm uses a location map to find the locations of other spheres. The following details each step. 
 
 1. As an example, we use a T2 map that is rotated by 30 degrees to test if the algorithm is robust to rotation. The algorithm is able to first detect sphere 1.
 <p align="center"> <a>
