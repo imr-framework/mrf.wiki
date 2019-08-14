@@ -6,7 +6,7 @@ To run MRF_recon.m, MIRT (Michigan Image Reconstruction Toolbox) is required. Th
 <p align="center"> <a>
     <img title="select raw data" src="https://github.com/imr-framework/mrf/blob/master/images/select raw data.png" width="275">
   </a></p>
-2. The script reads a .mat trajectory file as shown blow. The algorithm compares the length of raw data file and trajectory file to see if they match. If the raw data is longer than the trajectory file, the rewinder in the end will be cut.
+2. The script reads a .mat trajectory file as shown blow. A sample trajectory file can be found in Sample_Data/K_Traj4rec.mat. The algorithm compares the length of raw data file and trajectory file to see if they match. If the raw data is longer than the trajectory file, the rewinder in the end will be cut.
 <p align="center"> <a>
     <img title="select traj data" src="https://github.com/imr-framework/mrf/blob/master/images/select traj data.png" width="275">
   </a></p>
