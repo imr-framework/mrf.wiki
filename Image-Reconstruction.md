@@ -16,7 +16,7 @@ To run **MRF_recon.m**, MIRT (Michigan Image Reconstruction Toolbox) is required
   </a></p>
 4. Depending on the location of the coil, when combining data from different coils, their phase needs to be corrected. This idea is well explained in [1].
 
-Then it will generate reconstructed image as shown below.
+Then it will generate reconstructed image as shown below (all 1000 time points).
 <p align="center"> <a>
     <img title="phantom image" src="https://github.com/imr-framework/mrf/blob/master/images/T1_plane_1_1000.gif" width="225">
   </a></p>
