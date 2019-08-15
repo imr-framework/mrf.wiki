@@ -18,7 +18,7 @@ To run **MRF_recon.m**, MIRT (Michigan Image Reconstruction Toolbox) is required
 
 Then it will generate reconstructed image as shown below.
 <p align="center"> <a>
-    <img title="phantom image" src="https://github.com/imr-framework/mrf/blob/master/images/T1_plane_1_400.gif" width="225">
+    <img title="phantom image" src="https://github.com/imr-framework/mrf/blob/master/images/T1_plane_1_1000.gif" width="225">
   </a></p>
 
 ## Reference
