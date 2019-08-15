@@ -2,7 +2,7 @@ This script reconstructs images based on raw data and trajectory file.
 
 ## Method
 To run **MRF_recon.m**, MIRT (Michigan Image Reconstruction Toolbox) is required. The script will ask the user to locate a **.dat** raw data file and a **.mat** trajectory file, convert the .dat file to .mat file, multiply the density compensation function (dcf) with raw data, and then reconstruct the data using sliding window and complex coil combination method. The following details each step. 
-1. The script reads a **.dat** raw data and convert it to **.mat** raw data as shown below, then concatenates the data from different partitions. A sample raw data file can be found in **Sample_Data/T1_plane_raw_data.dat**. The data contains is generated using the sequence described in **Sequence design** part.
+1. The script reads a **.dat** raw data and convert it to **.mat** raw data as shown below, then concatenates the data from different partitions. A sample raw data file can be found in **Sample_Data/T1_plane_raw_data.dat**. The data is acquired using the sequence described in **Sequence design** part.
 <p align="center"> <a>
     <img title="select raw data" src="https://github.com/imr-framework/mrf/blob/master/images/select raw data.png" width="275">
   </a></p>
