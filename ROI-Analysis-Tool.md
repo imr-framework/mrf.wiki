@@ -17,3 +17,5 @@ The algorithm is a two step process. The first step, the algorithm tries to loca
 
 The assumption that the algorithm is based on is largely true but sometimes small adjustments on the location maps are required for better performance. 
 
+## Demo
+To test this module, please run **ROI_analysis_tool/ROI_ana_demo.m**. This script calls **NIST_ROI_ana.m** and perform ROI analysis on NIST phantom. 
