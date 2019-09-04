@@ -21,6 +21,9 @@ A **.seq** file will also be generated in the same folder which has the name as 
   </a></p>
 This .seq file has been verified on a scanner. User should be able to test the sequence on any scanner with the latest version of pulseq interpreter. 
 
+## Demo
+To test this module, please run **Sequence_Design/sequence_design_demo.m**. The script calls **gen_MRF_sequence_pulseq.m** and returns the **.seq** file and related parameters. 
+
 ## Reference
 [1] Layton K, Kroboth S, Jia F et al. Pulseq: A rapid and hardware-independent pulse sequence prototyping framework. Magn Reson Med. 2016;77(4):1544-1552. doi:10.1002/mrm.26235
 
