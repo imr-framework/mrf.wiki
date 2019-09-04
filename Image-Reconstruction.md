@@ -21,5 +21,8 @@ Then it will generate reconstructed image as shown below (all 1000 time points).
     <img title="phantom image" src="https://github.com/imr-framework/mrf/blob/master/images/T1_plane_1_1000.gif" width="225">
   </a></p>
 
+## Demo
+To test this module, please run **Image_Reconstruction/MRF_recon_demo.m**. This script calls **MRF_recon.m** and reconstruct images based on input trajectory and raw data file.
+
 ## Reference
 [1] Roemer P, Edelstein W, Hayes C, Souza S, Mueller O. The NMR phased array. Magn Reson Med. 1990;16(2):192-225. doi:10.1002/mrm.1910160203
