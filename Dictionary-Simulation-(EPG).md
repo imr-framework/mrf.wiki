@@ -9,7 +9,7 @@ The dictionary is simulated using Extend Phase Graph (EPG) [1]. In the MRF packa
 
 4. Three signal evolution representing Sphere 1, Sphere 5, and Sphere 10 of ISMRM/NIST phantom is shown below.
 <p align="center"> <a>
-    <img title="EPG dictionary signal evolution" src="https://github.com/imr-framework/imr-framework.github.io/blob/master/img/portfolio/dict_evo.png" width="225">
+    <img title="EPG dictionary signal evolution" src="https://github.com/imrframework/mrf/blob/master/images/dict_evo.png" width="225">
   </a></p>
 
 ## Reference 
