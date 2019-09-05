@@ -11,7 +11,6 @@ The dictionary is simulated using Extend Phase Graph (EPG) [1]. In the MRF packa
 <p align="center"> <a>
     <img title="EPG dictionary signal evolution" src="https://github.com/imr-framework/imr-framework.github.io/blob/master/img/portfolio/dict_evo.png" width="225">
   </a></p>
-<h1 align="center"> Open Source MRF </h1> <br>
 
 ## Reference 
 [1] Weigel M. Extended phase graphs: Dephasing, RF pulses, and echoes - pure and simple. Journal of Magnetic Resonance Imaging. 2014;41(2):266-295. doi:10.1002/jmri.24619
