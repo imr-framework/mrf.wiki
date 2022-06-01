@@ -12,5 +12,7 @@ The dictionary is simulated using Extend Phase Graph (EPG) [1]. In the MRF packa
     <img title="signal evo" src="https://github.com/imr-framework/mrf/blob/master/images/dict_evo.png" width="225">
   </a></p>
 
+5. We compared our implementation of EPG to Shaihan Malik's EPG implementation EPG-X (https://github.com/mriphysics/EPG-X). The comparison of T1 = 782.1 ms and T2 = 62.51 ms are shown below.
+
 ## Reference 
 [1] Weigel M. Extended phase graphs: Dephasing, RF pulses, and echoes - pure and simple. Journal of Magnetic Resonance Imaging. 2014;41(2):266-295. doi:10.1002/jmri.24619
